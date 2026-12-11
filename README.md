@@ -19,7 +19,7 @@ CryptoPulse is a high-performance, real-time cryptocurrency tracking dashboard f
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+## Tech Stack & Architecture
 
 This dashboard is designed to run completely on the client side, offering fast execution and straightforward static deployment.
 
